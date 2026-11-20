@@ -1,0 +1,221 @@
+/* =================================================
+   ATURAN RESPONSIF GLOBAL ZIWAN (HP & TABLET)
+   ================================================= */
+@media (max-width: 768px) {
+
+    /* 1. NAVBAR HALAMAN USER (index.php, katalog.php, dll) */
+    nav {
+        flex-direction: column !important;
+        padding: 15px !important;
+        gap: 12px !important;
+        text-align: center;
+    }
+
+    .logo {
+        font-size: 1.5rem !important;
+        white-space: nowrap;
+    }
+
+    .menu {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 8px 14px !important;
+        width: 100%;
+    }
+
+    /* Reset margin-left inline agar menu tidak miring/berantakan */
+    .menu a,
+    .menu span {
+        margin-left: 0 !important;
+        white-space: nowrap !important;
+        font-size: 0.9rem !important;
+    }
+
+    /* 2. HERO & FITUR (index.php) */
+    .hero {
+        padding: 50px 20px !important;
+    }
+
+    .hero h1 {
+        font-size: 2.1rem !important;
+        line-height: 1.25;
+    }
+
+    .hero p {
+        font-size: 1rem !important;
+        margin-bottom: 28px !important;
+    }
+
+    .btn-cta {
+        font-size: 1rem !important;
+        padding: 13px 30px !important;
+    }
+
+    .features {
+        padding: 25px 15px !important;
+        gap: 15px !important;
+    }
+
+    .feature-card {
+        width: 100% !important;
+        max-width: 360px;
+        padding: 22px !important;
+    }
+
+    /* 3. KATALOG (katalog.php) */
+    .container {
+        margin: 25px auto !important;
+        padding: 0 15px !important;
+    }
+
+    .container h1 {
+        font-size: 1.8rem !important;
+    }
+
+    .search-box {
+        width: 100%;
+    }
+
+    .search-input {
+        font-size: 0.9rem !important;
+        padding: 10px 15px !important;
+    }
+
+    .search-btn {
+        padding: 10px 18px !important;
+    }
+
+    .game-card {
+        width: calc(50% - 10px) !important; /* 2 kartu sejajar rapi di HP */
+        min-width: 140px;
+        padding: 15px 10px !important;
+    }
+
+    .game-icon {
+        width: 60px !important;
+        height: 60px !important;
+        font-size: 1.5rem !important;
+    }
+
+    .game-title {
+        font-size: 1rem !important;
+    }
+
+    /* 4. LOGIN, LOGIN ADMIN, & INVOICE */
+    .login-container {
+        margin: 20px !important;
+        padding: 28px 20px !important;
+    }
+
+    .struk-container {
+        padding: 20px !important;
+    }
+
+    .info-row {
+        gap: 10px;
+        font-size: 0.88rem !important;
+    }
+
+    /* 5. HALAMAN ADMIN (kelola_game, kelola_member, kelola_produk, dll) */
+    body:has(.nav-admin) {
+        padding: 15px !important;
+    }
+
+    .nav-admin {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 8px !important;
+        align-items: center;
+    }
+
+    .nav-admin a {
+        float: none !important;
+        margin-right: 0 !important;
+        background: rgba(255, 255, 255, 0.08);
+        padding: 8px 12px;
+        border-radius: 6px;
+        font-size: 0.85rem !important;
+        white-space: nowrap;
+    }
+
+    .form-container {
+        padding: 18px !important;
+    }
+
+    .filter-box {
+        flex-direction: column !important;
+        align-items: stretch !important;
+        gap: 10px !important;
+    }
+
+    .filter-box h2 {
+        margin-bottom: 5px !important;
+        font-size: 1.2rem !important;
+    }
+
+    .filter-box select {
+        width: 100% !important;
+    }
+
+    /* Agar semua tabel admin bisa digeser kiri-kanan di HP tanpa merusak layout */
+    table {
+        display: block !important;
+        width: 100% !important;
+        overflow-x: auto !important;
+        -webkit-overflow-scrolling: touch;
+        white-space: nowrap;
+    }
+
+    th, td {
+        padding: 10px 12px !important;
+        font-size: 0.88rem !important;
+    }
+
+    /* 6. HALAMAN MAINTENANCE TRANSAKSI (transaksi_maintenance.php) */
+    body:has(.toolbar) {
+        padding: 15px !important;
+    }
+
+    .header {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 15px !important;
+    }
+
+    .header > div:last-child {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        width: 100%;
+    }
+
+    .btn-back,
+    .btn-logout {
+        margin-right: 0 !important;
+        padding: 8px 14px !important;
+        font-size: 0.85rem !important;
+    }
+
+    .toolbar form {
+        flex-direction: column !important;
+        align-items: stretch !important;
+    }
+
+    .toolbar input,
+    .toolbar select,
+    .toolbar button,
+    .toolbar a {
+        width: 100% !important;
+        margin-left: 0 !important;
+        text-align: center;
+    }
+
+    .modal-box {
+        margin: 15px !important;
+        padding: 20px !important;
+        max-height: 90vh;
+        overflow-y: auto;
+    }
+}
