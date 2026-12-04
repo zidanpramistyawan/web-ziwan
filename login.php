@@ -53,6 +53,11 @@ if (isset($_SESSION['username'])) {
 
 <div class="login-container">
     <h2>ZIWAN ⭐</h2>
+    <?php if (isset($_SESSION['pending_order'])): ?>
+        <div style="background: rgba(0, 210, 255, 0.15); border: 1px solid #00d2ff; padding: 10px; border-radius: 8px; margin-bottom: 15px; font-size: 0.9rem; color: #00d2ff;">
+            🛒 Pesananmu tersimpan sementara. Silakan <strong>Masuk</strong> atau <strong>Daftar</strong> untuk langsung melanjutkan ke pembayaran.
+        </div>
+    <?php endif; ?>
 
     <!-- FORM LOGIN -->
     <div id="form-login">
