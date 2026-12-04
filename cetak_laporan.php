@@ -42,7 +42,7 @@ include 'koneksi.php';
 
     <div class="header-laporan">
         <h1>LAPORAN TRANSAKSI - ZIWAN STORE</h1>
-        <p>Dicetak pada: <?= date('d-m-Y H:i:s'); ?></p>
+        <p>Dicetak pada: <?= date('d-m-Y H:i:s'); ?> WIB</p>
         <p>Admin Bertugas: <?= htmlspecialchars($_SESSION['admin_username'], ENT_QUOTES, 'UTF-8'); ?></p>
     </div>
 
