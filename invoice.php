@@ -103,7 +103,7 @@ $link_wa = "https://wa.me/" . $no_wa_admin . "?text=" . urlencode($pesan_wa);
     </div>
     <div class="info-row">
         <span class="label">Tanggal</span>
-        <span class="value"><?= date('d M Y, H:i', strtotime($data['tanggal_transaksi'])); ?></span>
+        <span class="value"><?= date('d M Y, H:i', strtotime($data['tanggal_transaksi'])); ?> WIB</span>
     </div>
     <div class="info-row">
         <span class="label">Pembeli</span>
